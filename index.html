@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for SuraSole Fall Risk - a medical insole application for fall risk assessment and gait analysis.">
+    <title>Privacy Policy - SuraSole Fall Risk</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --color-bg: #0a0e1a;
+            --color-surface: #111827;
+            --color-surface-alt: #1a2235;
+            --color-border: rgba(99, 179, 237, 0.12);
+            --color-primary: #60a5fa;
+            --color-primary-glow: rgba(96, 165, 250, 0.15);
+            --color-secondary: #818cf8;
+            --color-accent: #34d399;
+            --color-text: #e2e8f0;
+            --color-text-muted: #94a3b8;
+            --color-text-heading: #f1f5f9;
+            --radius: 16px;
+            --radius-sm: 10px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--color-bg);
+            color: var(--color-text);
+            line-height: 1.75;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Animated background gradient */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background:
+                radial-gradient(ellipse 80% 50% at 50% -20%, rgba(96, 165, 250, 0.08), transparent),
+                radial-gradient(ellipse 60% 40% at 80% 80%, rgba(129, 140, 248, 0.06), transparent),
+                radial-gradient(ellipse 50% 30% at 10% 60%, rgba(52, 211, 153, 0.04), transparent);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* Header */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(20px) saturate(1.4);
+            -webkit-backdrop-filter: blur(20px) saturate(1.4);
+            background: rgba(10, 14, 26, 0.75);
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 18px 24px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .header-logo {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 18px;
+            color: #fff;
+            flex-shrink: 0;
+            box-shadow: 0 0 20px rgba(96, 165, 250, 0.25);
+        }
+
+        .header-title {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--color-text-heading);
+            letter-spacing: -0.02em;
+        }
+
+        .header-subtitle {
+            font-size: 0.78rem;
+            color: var(--color-text-muted);
+            font-weight: 400;
+        }
+
+        /* Main container */
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 48px 24px 80px;
+        }
+
+        /* Hero section */
+        .hero {
+            text-align: center;
+            margin-bottom: 56px;
+            padding: 48px 24px;
+            background: linear-gradient(135deg, var(--color-surface), var(--color-surface-alt));
+            border-radius: var(--radius);
+            border: 1px solid var(--color-border);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at 30% 30%, rgba(96, 165, 250, 0.05), transparent 50%);
+            animation: hero-glow 8s ease-in-out infinite alternate;
+        }
+
+        @keyframes hero-glow {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(5%, 5%); }
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--color-text-heading);
+            margin-bottom: 12px;
+            letter-spacing: -0.03em;
+            position: relative;
+        }
+
+        .hero h1 span {
+            background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero .effective-date {
+            font-size: 0.9rem;
+            color: var(--color-text-muted);
+            position: relative;
+        }
+
+        .hero .effective-date strong {
+            color: var(--color-primary);
+            font-weight: 600;
+        }
+
+        /* Table of Contents */
+        .toc {
+            background: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius);
+            padding: 28px 32px;
+            margin-bottom: 48px;
+        }
+
+        .toc-title {
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--color-text-muted);
+            margin-bottom: 16px;
+        }
+
+        .toc ol {
+            list-style: none;
+            counter-reset: toc-counter;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 8px;
+        }
+
+        .toc li {
+            counter-increment: toc-counter;
+        }
+
+        .toc a {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 12px;
+            border-radius: var(--radius-sm);
+            color: var(--color-text);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 400;
+            transition: all 0.2s ease;
+        }
+
+        .toc a::before {
+            content: counter(toc-counter, decimal-leading-zero);
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--color-primary);
+            opacity: 0.7;
+            min-width: 20px;
+        }
+
+        .toc a:hover {
+            background: var(--color-primary-glow);
+            color: var(--color-primary);
+        }
+
+        /* Section styling */
+        .section {
+            margin-bottom: 40px;
+            scroll-margin-top: 90px;
+        }
+
+        .section-card {
+            background: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius);
+            padding: 32px;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .section-card:hover {
+            border-color: rgba(96, 165, 250, 0.25);
+            box-shadow: 0 4px 32px rgba(96, 165, 250, 0.06);
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--color-text-heading);
+            margin-bottom: 18px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            letter-spacing: -0.02em;
+        }
+
+        h2 .section-number {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--color-primary);
+            background: var(--color-primary-glow);
+            padding: 4px 10px;
+            border-radius: 6px;
+            letter-spacing: 0.04em;
+        }
+
+        h3 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--color-text-heading);
+            margin-top: 22px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 14px;
+            color: var(--color-text);
+            font-size: 0.95rem;
+        }
+
+        ul, ol {
+            margin-bottom: 14px;
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+            color: var(--color-text);
+        }
+
+        li::marker {
+            color: var(--color-primary);
+        }
+
+        strong {
+            color: var(--color-text-heading);
+            font-weight: 600;
+        }
+
+        /* Info callout */
+        .callout {
+            background: rgba(96, 165, 250, 0.06);
+            border-left: 3px solid var(--color-primary);
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            padding: 16px 20px;
+            margin: 18px 0;
+            font-size: 0.9rem;
+        }
+
+        .callout.warning {
+            background: rgba(251, 191, 36, 0.06);
+            border-left-color: #fbbf24;
+        }
+
+        /* Data table */
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 18px 0;
+            font-size: 0.9rem;
+        }
+
+        .data-table th,
+        .data-table td {
+            text-align: left;
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .data-table th {
+            font-weight: 600;
+            color: var(--color-text-heading);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            background: rgba(96, 165, 250, 0.04);
+        }
+
+        .data-table td {
+            color: var(--color-text);
+        }
+
+        .data-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* Contact card */
+        .contact-card {
+            background: linear-gradient(135deg, rgba(96, 165, 250, 0.08), rgba(129, 140, 248, 0.06));
+            border: 1px solid rgba(96, 165, 250, 0.2);
+            border-radius: var(--radius);
+            padding: 28px 32px;
+            margin-top: 12px;
+        }
+
+        .contact-card a {
+            color: var(--color-primary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .contact-card a:hover {
+            color: var(--color-accent);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 40px 24px;
+            color: var(--color-text-muted);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--color-border);
+            margin-top: 20px;
+        }
+
+        .footer .brand {
+            font-weight: 600;
+            color: var(--color-text-heading);
+        }
+
+        /* Badge */
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            background: rgba(52, 211, 153, 0.1);
+            color: var(--color-accent);
+            border: 1px solid rgba(52, 211, 153, 0.2);
+        }
+
+        .badge::before {
+            content: '●';
+            font-size: 0.5rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 640px) {
+            .container {
+                padding: 32px 16px 60px;
+            }
+
+            .hero {
+                padding: 32px 20px;
+            }
+
+            .hero h1 {
+                font-size: 1.7rem;
+            }
+
+            .section-card {
+                padding: 24px 20px;
+            }
+
+            .toc ol {
+                grid-template-columns: 1fr;
+            }
+
+            .data-table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+
+        /* Fade-in animation */
+        .section {
+            opacity: 0;
+            transform: translateY(16px);
+            animation: fade-up 0.5s ease forwards;
+        }
+
+        .section:nth-child(1)  { animation-delay: 0.05s; }
+        .section:nth-child(2)  { animation-delay: 0.1s; }
+        .section:nth-child(3)  { animation-delay: 0.15s; }
+        .section:nth-child(4)  { animation-delay: 0.2s; }
+        .section:nth-child(5)  { animation-delay: 0.25s; }
+        .section:nth-child(6)  { animation-delay: 0.3s; }
+        .section:nth-child(7)  { animation-delay: 0.35s; }
+        .section:nth-child(8)  { animation-delay: 0.4s; }
+        .section:nth-child(9)  { animation-delay: 0.45s; }
+        .section:nth-child(10) { animation-delay: 0.5s; }
+        .section:nth-child(11) { animation-delay: 0.55s; }
+
+        @keyframes fade-up {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+    <div class="header-inner">
+        <div class="header-logo">S</div>
+        <div>
+            <div class="header-title">SuraSole Fall Risk</div>
+            <div class="header-subtitle">Privacy Policy</div>
+        </div>
+    </div>
+</header>
+
+<!-- Main Content -->
+<main class="container">
+
+    <!-- Hero -->
+    <div class="hero">
+        <h1>Privacy <span>Policy</span></h1>
+        <p class="effective-date">
+            Effective Date: <strong>July 16, 2026</strong>
+            &nbsp;&nbsp;
+            <span class="badge">Current Version</span>
+        </p>
+    </div>
+
+    <!-- Table of Contents -->
+    <nav class="toc" aria-label="Table of contents">
+        <div class="toc-title">Contents</div>
+        <ol>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#information-we-collect">Information We Collect</a></li>
+            <li><a href="#how-we-use">How We Use Your Information</a></li>
+            <li><a href="#data-sharing">Data Sharing & Disclosure</a></li>
+            <li><a href="#data-storage">Data Storage & Security</a></li>
+            <li><a href="#bluetooth">Bluetooth & Device Permissions</a></li>
+            <li><a href="#third-party">Third-Party Services</a></li>
+            <li><a href="#your-rights">Your Rights</a></li>
+            <li><a href="#children">Children's Privacy</a></li>
+            <li><a href="#changes">Changes to This Policy</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ol>
+    </nav>
+
+    <!-- Section 1: Introduction -->
+    <section class="section" id="introduction">
+        <div class="section-card">
+            <h2><span class="section-number">01</span> Introduction</h2>
+            <p>
+                SuraSole Fall Risk ("the App") is a medical-grade insole application developed by
+                <strong>SuraTec</strong>. The App is designed to assess fall risk, analyze gait patterns,
+                monitor foot pressure distribution, and provide personalized exercise training recommendations
+                through data collected from smart insole devices.
+            </p>
+            <p>
+                This Privacy Policy explains how we collect, use, store, and protect your personal and
+                health-related information when you use our App. By using SuraSole Fall Risk, you agree
+                to the practices described in this policy.
+            </p>
+            <div class="callout">
+                We are committed to protecting your privacy and handling your health data with the
+                highest standards of security and confidentiality.
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Information We Collect -->
+    <section class="section" id="information-we-collect">
+        <div class="section-card">
+            <h2><span class="section-number">02</span> Information We Collect</h2>
+
+            <h3>Personal Information</h3>
+            <p>When you create an account or use the App, we may collect:</p>
+            <ul>
+                <li>Name, email address, and account credentials</li>
+                <li>Profile information (age, gender, height, weight)</li>
+                <li>Medical notes and health-related information you provide</li>
+            </ul>
+
+            <h3>Health & Sensor Data</h3>
+            <p>Through the connected smart insole device, we collect:</p>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Data Type</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Foot Pressure Data</strong></td>
+                        <td>Pressure distribution maps from insole sensors (4-sensor and 8-sensor models)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Gait Analysis Data</strong></td>
+                        <td>Walking patterns, stride analysis, and balance metrics</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Fall Risk Assessment</strong></td>
+                        <td>Results from standardized tests (e.g., 10-Meter Walk Test, Standing Balance)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Balance Data</strong></td>
+                        <td>Left and right foot balance measurements and center of pressure</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Exercise & Training Data</strong></td>
+                        <td>Training progress, exercise completion records</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Monofilament Test Data</strong></td>
+                        <td>Sensory assessment results for diabetic foot screening</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Device & Technical Information</h3>
+            <ul>
+                <li>Device model, operating system version, and unique device identifiers</li>
+                <li>Bluetooth connection data (for insole device pairing)</li>
+                <li>Network connectivity status</li>
+                <li>App usage analytics and crash reports</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Section 3: How We Use Your Information -->
+    <section class="section" id="how-we-use">
+        <div class="section-card">
+            <h2><span class="section-number">03</span> How We Use Your Information</h2>
+            <p>We use the information we collect to:</p>
+            <ul>
+                <li><strong>Provide Core Services:</strong> Generate pressure maps, gait analysis reports, fall risk assessments, and personalized exercise recommendations</li>
+                <li><strong>Personalize Your Experience:</strong> Tailor training programs based on your risk level (low, moderate, or high)</li>
+                <li><strong>Sync Data:</strong> Store and synchronize your health data across sessions via Firebase cloud services</li>
+                <li><strong>Enable Communication:</strong> Send push notifications for reminders, training updates, and important health alerts</li>
+                <li><strong>Support Healthcare:</strong> Allow healthcare providers (with your consent) to view patient data, medical notes, and assessment results</li>
+                <li><strong>Recommend Products:</strong> Suggest appropriate footwear based on your foot assessment data</li>
+                <li><strong>Improve the App:</strong> Analyze usage patterns to enhance features, fix issues, and improve overall performance</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Section 4: Data Sharing -->
+    <section class="section" id="data-sharing">
+        <div class="section-card">
+            <h2><span class="section-number">04</span> Data Sharing & Disclosure</h2>
+            <p>We do <strong>not</strong> sell your personal or health data to third parties. We may share data in the following limited circumstances:</p>
+            <ul>
+                <li><strong>Healthcare Providers:</strong> With your explicit consent, we may share health assessment data with your designated healthcare professionals</li>
+                <li><strong>Service Providers:</strong> We use Firebase (Google) for data storage, authentication, and push notifications. These providers are bound by their own privacy policies</li>
+                <li><strong>Legal Requirements:</strong> We may disclose information if required by law, regulation, or legal process</li>
+                <li><strong>Research Purposes:</strong> Anonymized and aggregated data may be used for academic research to improve fall prevention. Individual identification is not possible from such data</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Section 5: Data Storage & Security -->
+    <section class="section" id="data-storage">
+        <div class="section-card">
+            <h2><span class="section-number">05</span> Data Storage & Security</h2>
+            <p>
+                Your data is stored using <strong>Firebase Realtime Database</strong> and <strong>local device storage</strong>
+                (via AsyncStorage and Redux Persist). We implement industry-standard security measures including:
+            </p>
+            <ul>
+                <li>Encrypted data transmission (HTTPS/TLS)</li>
+                <li>Firebase Authentication for secure account access</li>
+                <li>Secure local storage with Redux Persist encryption</li>
+                <li>Regular security audits and updates</li>
+            </ul>
+            <div class="callout warning">
+                While we strive to protect your data, no method of electronic transmission or storage
+                is 100% secure. We encourage you to use strong passwords and keep your device secure.
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Bluetooth & Permissions -->
+    <section class="section" id="bluetooth">
+        <div class="section-card">
+            <h2><span class="section-number">06</span> Bluetooth & Device Permissions</h2>
+            <p>The App requires certain device permissions to function properly:</p>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Permission</th>
+                        <th>Purpose</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Bluetooth</strong></td>
+                        <td>To connect with and receive data from the SuraSole smart insole device</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Location</strong></td>
+                        <td>Required by Android for Bluetooth Low Energy (BLE) scanning (we do not track your location)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Camera</strong></td>
+                        <td>To capture images for medical notes and wound documentation</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Microphone</strong></td>
+                        <td>For audio recording features in medical notes</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Storage</strong></td>
+                        <td>To save reports, export data (e.g., Excel files), and store captured images</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Notifications</strong></td>
+                        <td>To send reminders and alerts about training and assessments</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="callout">
+                You can manage these permissions at any time through your device's Settings. Denying
+                certain permissions may limit some app features.
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Third-Party Services -->
+    <section class="section" id="third-party">
+        <div class="section-card">
+            <h2><span class="section-number">07</span> Third-Party Services</h2>
+            <p>The App integrates with the following third-party services, each governed by their own privacy policies:</p>
+            <ul>
+                <li><strong>Firebase (Google):</strong> Authentication, Realtime Database, Cloud Messaging — <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener" style="color: var(--color-primary);">Firebase Privacy Policy</a></li>
+                <li><strong>PubNub:</strong> Real-time data communication — <a href="https://www.pubnub.com/privacy-policy/" target="_blank" rel="noopener" style="color: var(--color-primary);">PubNub Privacy Policy</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Section 8: Your Rights -->
+    <section class="section" id="your-rights">
+        <div class="section-card">
+            <h2><span class="section-number">08</span> Your Rights</h2>
+            <p>You have the following rights regarding your personal data:</p>
+            <ul>
+                <li><strong>Access:</strong> Request a copy of your personal and health data</li>
+                <li><strong>Correction:</strong> Update or correct inaccurate information through the Profile section</li>
+                <li><strong>Deletion:</strong> Request deletion of your account and associated data by contacting us</li>
+                <li><strong>Portability:</strong> Export your data in standard formats (e.g., Excel)</li>
+                <li><strong>Withdraw Consent:</strong> Revoke previously granted permissions at any time</li>
+                <li><strong>Opt-Out:</strong> Disable push notifications through your device settings</li>
+            </ul>
+            <p>
+                To exercise any of these rights, please contact us using the information provided in
+                the Contact section below.
+            </p>
+        </div>
+    </section>
+
+    <!-- Section 9: Children's Privacy -->
+    <section class="section" id="children">
+        <div class="section-card">
+            <h2><span class="section-number">09</span> Children's Privacy</h2>
+            <p>
+                SuraSole Fall Risk is designed for adults and healthcare professionals. We do not
+                knowingly collect personal information from children under the age of 13. If we become
+                aware that we have collected data from a child under 13, we will promptly delete such
+                information. If you believe a child has provided us with personal information, please
+                contact us immediately.
+            </p>
+        </div>
+    </section>
+
+    <!-- Section 10: Changes to This Policy -->
+    <section class="section" id="changes">
+        <div class="section-card">
+            <h2><span class="section-number">10</span> Changes to This Policy</h2>
+            <p>
+                We may update this Privacy Policy from time to time. When we make changes, we will
+                update the "Effective Date" at the top of this page and notify you through the App.
+                We encourage you to review this policy periodically to stay informed about how we
+                protect your data.
+            </p>
+        </div>
+    </section>
+
+    <!-- Section 11: Contact Us -->
+    <section class="section" id="contact">
+        <div class="section-card">
+            <h2><span class="section-number">11</span> Contact Us</h2>
+            <p>
+                If you have any questions, concerns, or requests regarding this Privacy Policy or
+                our data practices, please contact us:
+            </p>
+            <div class="contact-card">
+                <p><strong>SuraTec</strong></p>
+                <p>📧 Email: <a href="mailto:contact@suratec.com">contact@suratec.com</a></p>
+                <p>🌐 App: SuraSole Fall Risk</p>
+                <p style="margin-bottom:0;">📱 Available on Google Play Store</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>© 2026 <span class="brand">SuraTec</span>. All rights reserved.</p>
+    <p style="margin-top: 6px;">SuraSole Fall Risk — Medical Insole Application</p>
+</footer>
+
+</body>
+</html>
